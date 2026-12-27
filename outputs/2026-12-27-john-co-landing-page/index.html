@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>John &amp; Co.</title>
+  <meta name="description" content="Independent studio for design, software, writing, film, and analytical research — based in Saigon, working remotely.">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#F9F8F6" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#12100E" media="(prefers-color-scheme: dark)">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%231C1917'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-weight='600' font-size='40' fill='%23D97706'%3E%26%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500..600;1,6..72,600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var root = document.documentElement;
+      try {
+        var savedTheme = window.localStorage.getItem('jc-theme');
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (savedTheme === 'dark' || (!savedTheme && prefersDark)) {
+          root.setAttribute('data-theme', 'dark');
+        }
+        var savedLang = window.localStorage.getItem('jc-lang');
+        if (savedLang === 'vi') {
+          root.setAttribute('lang', 'vi');
+        }
+      } catch (err) {
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          root.setAttribute('data-theme', 'dark');
+        }
+      }
+      try {
+        var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (!reduceMotion) {
+          root.classList.add('jc-anim-ready');
+        }
+      } catch (err) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <div id="top" class="c3-root">
+    <div class="c3-shell">
+      <header class="c3-header" data-enter data-delay="0">
+        <a class="c3-wordmark" href="#top">John <em>&amp; Co.</em></a>
+        <span class="c3-loc" data-i18n="loc">Saigon · Remote</span>
+        <span class="c3-header-sep" aria-hidden="true"></span>
+        <div class="c3-header-controls">
+          <div class="c3-lang-group" role="group" aria-label="Language">
+            <button type="button" class="c3-lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="c3-lang-btn" data-lang="vi" aria-pressed="false">VI</button>
+          </div>
+          <button type="button" class="c3-theme-btn" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+            <svg class="c3-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+            </svg>
+            <svg class="c3-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+          </button>
+        </div>
+      </header>
+
+      <h1 class="c3-intro" data-i18n="intro" data-enter data-delay="60">Independent studio for design, software, writing, film, and analytical research — built carefully for growing teams.</h1>
+
+      <main class="c3-stage">
+        <div class="c3-index" role="group" aria-label="Studio index" data-c3-index data-reveal data-delay="120">
+          <button type="button" class="c3-row is-active" data-plate-idx="0" aria-pressed="true" data-caption-en="Print &amp; Identity" data-caption-vi="In ấn &amp; Nhận diện">
+            <span class="c3-row-num" aria-hidden="true">01</span>
+            <span class="c3-row-body">
+              <span class="c3-row-title" data-i18n="row_0_title">Brand &amp; Print</span>
+              <span class="c3-row-sub" data-i18n="row_0_sub">Menus, banners, business cards, print decks</span>
+            </span>
+            <svg class="c3-row-arrow" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M5 13L13 5M13 5H6.5M13 5V11.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+
+          <button type="button" class="c3-row" data-plate-idx="1" aria-pressed="false" data-caption-en="Web &amp; Systems" data-caption-vi="Web &amp; Hệ thống">
+            <span class="c3-row-num" aria-hidden="true">02</span>
+            <span class="c3-row-body">
+              <span class="c3-row-title" data-i18n="row_1_title">Web &amp; Software</span>
+              <span class="c3-row-sub" data-i18n="row_1_sub">Websites, storefronts, booking flows, internal tools</span>
+            </span>
+            <svg class="c3-row-arrow" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M5 13L13 5M13 5H6.5M13 5V11.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+
+          <button type="button" class="c3-row" data-plate-idx="2" aria-pressed="false" data-caption-en="Editorial &amp; Voice" data-caption-vi="Biên tập &amp; Giọng văn">
+            <span class="c3-row-num" aria-hidden="true">03</span>
+            <span class="c3-row-body">
+              <span class="c3-row-title" data-i18n="row_2_title">Copywriting</span>
+              <span class="c3-row-sub" data-i18n="row_2_sub">Web copy, video scripts, founder editorial notes</span>
+            </span>
+            <svg class="c3-row-arrow" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M5 13L13 5M13 5H6.5M13 5V11.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+
+          <button type="button" class="c3-row" data-plate-idx="3" aria-pressed="false" data-caption-en="Film &amp; Social" data-caption-vi="Hình ảnh &amp; Chiến dịch">
+            <span class="c3-row-num" aria-hidden="true">04</span>
+            <span class="c3-row-body">
+              <span class="c3-row-title" data-i18n="row_3_title">Video &amp; Social</span>
+              <span class="c3-row-sub" data-i18n="row_3_sub">Short films, social reels, crisp campaign cuts</span>
+            </span>
+            <svg class="c3-row-arrow" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M5 13L13 5M13 5H6.5M13 5V11.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+
+          <button type="button" class="c3-row" data-plate-idx="4" aria-pressed="false" data-caption-en="Research &amp; Models" data-caption-vi="Nghiên cứu &amp; Mô hình">
+            <span class="c3-row-num" aria-hidden="true">05</span>
+            <span class="c3-row-body">
+              <span class="c3-row-title" data-i18n="row_4_title">Financial Research*</span>
+              <span class="c3-row-sub" data-i18n="row_4_sub">Financial models, analytical memos, sector briefs</span>
+            </span>
+            <svg class="c3-row-arrow" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+              <path d="M5 13L13 5M13 5H6.5M13 5V11.5" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"></path>
+            </svg>
+          </button>
+        </div>
+
+        <div class="c3-preview" data-reveal data-delay="180">
+          <figure class="c3-figure">
+            <div class="c3-frame">
+              <img class="c3-plate is-active" data-plate-idx="0" src="./assets/plate-print.jpg" alt="Editorial print stationery and identity layouts arranged on warm paper" loading="eager" decoding="async" aria-hidden="false">
+              <img class="c3-plate" data-plate-idx="1" src="./assets/plate-digital.jpg" alt="Minimal laptop workspace displaying clean web interface typography" loading="eager" decoding="async" aria-hidden="true">
+              <img class="c3-plate" data-plate-idx="2" src="./assets/plate-tactile.jpg" alt="Open linen notebook and pen resting beside printed editorial drafts" loading="eager" decoding="async" aria-hidden="true">
+              <img class="c3-plate" data-plate-idx="3" src="./assets/plate-studio.jpg" alt="Warm natural light across a creative studio desk and production notes" loading="eager" decoding="async" aria-hidden="true">
+              <img class="c3-plate" data-plate-idx="4" src="./assets/plate-architecture.jpg" alt="Architectural desk composition bathed in soft afternoon shadow" loading="eager" decoding="async" aria-hidden="true">
+            </div>
+            <figcaption class="c3-caption">
+              <span class="c3-counter" data-c3-counter>01 / 05</span>
+              <span class="c3-caption-sep" aria-hidden="true">&#8212;</span>
+              <span class="c3-caption-label" data-c3-caption data-i18n="plate_0">Print &amp; Identity</span>
+            </figcaption>
+          </figure>
+        </div>
+      </main>
+
+      <footer class="c3-footer" data-reveal data-delay="240">
+        <div class="c3-contact">
+          <a class="c3-mail" href="mailto:hello@johnandco.vn">hello@johnandco.vn</a>
+          <span class="c3-tbd">[TBD]</span>
+        </div>
+        <p class="c3-note" data-i18n="disclaimer">*Financial work is analytical research only.</p>
+        <p class="c3-copy" data-i18n="copyright">© 2026 John &amp; Co.</p>
+      </footer>
+    </div>
+  </div>
+</body>
+</html>
