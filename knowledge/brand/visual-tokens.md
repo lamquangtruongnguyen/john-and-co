@@ -40,6 +40,36 @@
 }
 ```
 
+### Dark Mode Tokens (Option D Dark)
+
+Finalized on the live C3 landing page (`outputs/2026-12-27-john-co-landing-page/styles.css`).
+
+| Token | Hex | Role | Contrast / Usage Note |
+| --- | --- | --- | --- |
+| `--jc-bg` | `#12100E` | Background | Dark warm espresso canvas |
+| `--jc-bg-alt` | `#181513` | Subtle Surface | Media frame backing and subtle dark bands |
+| `--jc-surface` | `#1C1917` | Surface | Elevated dark surface, cards, panels |
+| `--jc-ink` | `#FAF9F6` | Primary Ink | Primary text and headings on dark |
+| `--jc-muted` | `#A8A29E` | Muted Text | Secondary descriptions, captions, metadata on dark |
+| `--jc-border` | `#292524` | Border | Hairline dividers on dark |
+| `--jc-border-strong` | `#38322E` | Strong Border | Interactive and hover borders on dark |
+| `--jc-accent` | `#D97706` | Brand Accent | Primary CTAs, accent rules, signature logo mark |
+| `--jc-accent-text` | `#F59E0B` | Inline Accent Text | Accessible inline amber text on dark — never use `#B45309` on dark surfaces |
+
+```css
+html[data-theme="dark"] {
+  --jc-bg: #12100E;
+  --jc-bg-alt: #181513;
+  --jc-surface: #1C1917;
+  --jc-ink: #FAF9F6;
+  --jc-muted: #A8A29E;
+  --jc-border: #292524;
+  --jc-border-strong: #38322E;
+  --jc-accent: #D97706;
+  --jc-accent-text: #F59E0B;
+}
+```
+
 ## Typography (T1 — Modern "& Co." Editorial)
 
 All three families are **SIL OFL** (free for commercial use) and verified to include native `latin` and `vietnamese` subsets on Google Fonts.

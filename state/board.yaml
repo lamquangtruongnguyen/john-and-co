@@ -1,7 +1,20 @@
 # Operational Task Board
 # Statuses: todo | in_progress | blocked | done
 
-tasks: []
+tasks:
+  - id: TASK-001
+    title: "Step 4 — Governance, Chief of Staff, client isolation & state schemas"
+    owner: chief-of-staff
+    status: todo
+    blockers: []
+    notes: "Update AGENTS.md, agents/chief-of-staff.md, .gitignore (public-repo isolation), rules/client-isolation.md, documents/clients/TEMPLATE-profile.md, and state/ schemas (add scope field)."
+  - id: TASK-002
+    title: "Step 5 — Department agents, rules & skills (Wave 1: brand-design, it; Wave 2: copywriting, affiliate-video, finance)"
+    owner: chief-of-staff
+    status: todo
+    blockers:
+      - TASK-001
+    notes: "Co-design one department at a time, starting with Wave 1 (brand-design and it)."
 # Example:
 # - id: TASK-001
 #   title: Categorize December bank CSV
