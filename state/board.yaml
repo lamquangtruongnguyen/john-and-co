@@ -1,24 +1,42 @@
 # Operational Task Board
-# Statuses: todo | in_progress | blocked | done
+# Schema & enums: state/README.md
+# Statuses: todo | in_progress | in_review | blocked | done
 
 tasks:
   - id: TASK-001
     title: "Step 4 — Governance, Chief of Staff, client isolation & state schemas"
+    scope: internal
+    language: en
+    owner: chief-of-staff
+    status: done
+    blockers: []
+    approval_id: APR-002
+    created_at: "2026-12-27"
+    updated_at: "2026-12-27"
+    notes: "Completed AGENTS.md, agents/chief-of-staff.md, .gitignore, rules/client-isolation.md, documents/clients/TEMPLATE-profile.md, state/README.md, upgraded state/ schemas, and ADR-005."
+  - id: TASK-002
+    title: "Step 5 — Department agents, rules & skills (Wave 1: brand-design, it; Wave 2: copywriting, affiliate-video, finance)"
+    scope: internal
+    language: en
     owner: chief-of-staff
     status: todo
     blockers: []
-    notes: "Update AGENTS.md, agents/chief-of-staff.md, .gitignore (public-repo isolation), rules/client-isolation.md, documents/clients/TEMPLATE-profile.md, and state/ schemas (add scope field)."
-  - id: TASK-002
-    title: "Step 5 — Department agents, rules & skills (Wave 1: brand-design, it; Wave 2: copywriting, affiliate-video, finance)"
-    owner: chief-of-staff
-    status: todo
-    blockers:
-      - TASK-001
+    created_at: "2026-12-27"
+    updated_at: "2026-12-27"
     notes: "Co-design one department at a time, starting with Wave 1 (brand-design and it)."
-# Example:
-# - id: TASK-001
-#   title: Categorize December bank CSV
-#   owner: finance
-#   status: todo
+
+# Example (client-scoped entries must stay sanitized with opaque client IDs):
+# - id: TASK-010
+#   title: "Menu & banner print pack"
+#   scope: client:c-001
+#   language: vi
+#   owner: chief-of-staff
+#   pipeline:
+#     - copywriting
+#     - brand-design
+#   status: in_progress
 #   blockers: []
-#   output_dir: outputs/2026-12-27-december-close
+#   output_dir: outputs/clients/c-001/2026-12-28-menu-pack
+#   created_at: "2026-12-28"
+#   updated_at: "2026-12-28"
+#   notes: "Stage 1 copywriting dispatched."

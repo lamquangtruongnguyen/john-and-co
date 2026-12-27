@@ -1,8 +1,28 @@
-# Sensitive external records in documents/ (keep directory structure tracked)
+# Sensitive external & client records in documents/ (keep directory structure & template tracked)
 documents/inbox/*
 !documents/inbox/.gitkeep
 documents/archive/*
 !documents/archive/.gitkeep
+documents/clients/*
+!documents/clients/.gitkeep
+!documents/clients/TEMPLATE-profile.md
+
+# Private & client-scoped outputs (public-safe John & Co. outputs remain in outputs/YYYY-MM-DD-slug/)
+outputs/clients/*
+!outputs/clients/.gitkeep
+outputs/private/*
+!outputs/private/.gitkeep
+
+# Secrets, local env files & key material (never commit)
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*credentials*.json
+*service-account*.json
 
 # OS / editor noise
 .DS_Store
