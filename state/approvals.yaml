@@ -1,0 +1,12 @@
+# Guardrail Approval Queue
+# Statuses: pending | approved | rejected
+
+approvals: []
+# Example:
+# - id: APR-001
+#   agent: finance
+#   guardrail: guardrails/hard-stops.md#2
+#   action: Post December closing journal entries
+#   artifact: outputs/2026-12-27-december-close/journal-entries.csv
+#   status: pending
+#   requested_at: "2026-12-27T08:00:00Z"

@@ -1,0 +1,11 @@
+# Operational Task Board
+# Statuses: todo | in_progress | blocked | done
+
+tasks: []
+# Example:
+# - id: TASK-001
+#   title: Categorize December bank CSV
+#   owner: finance
+#   status: todo
+#   blockers: []
+#   output_dir: outputs/2026-12-27-december-close
