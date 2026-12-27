@@ -1,0 +1,49 @@
+name: Deploy Landing Page to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+    paths:
+      - "outputs/2026-12-27-john-co-landing-page/**"
+      - ".github/workflows/deploy-landing-page.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare static site bundle
+        run: |
+          mkdir -p _site
+          cp outputs/2026-12-27-john-co-landing-page/index.html _site/
+          cp outputs/2026-12-27-john-co-landing-page/styles.css _site/
+          cp outputs/2026-12-27-john-co-landing-page/app.js _site/
+          cp -R outputs/2026-12-27-john-co-landing-page/assets _site/
+          touch _site/.nojekyll
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "_site"
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4

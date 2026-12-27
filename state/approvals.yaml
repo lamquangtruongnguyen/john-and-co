@@ -1,7 +1,16 @@
 # Guardrail Approval Queue
 # Statuses: pending | approved | rejected
 
-approvals: []
+approvals:
+  - id: APR-001
+    agent: chief-of-staff
+    guardrail: guardrails/hard-stops.md#4
+    action: Deploy John & Co. C3 landing page to GitHub Pages (https://lamquangtruongnguyen.github.io/john-and-co/)
+    artifact: outputs/2026-12-27-john-co-landing-page/
+    status: approved
+    requested_at: "2026-12-27T10:35:00Z"
+    approved_at: "2026-12-27T10:37:00Z"
+    approved_by: Founder
 # Example:
 # - id: APR-001
 #   agent: finance
