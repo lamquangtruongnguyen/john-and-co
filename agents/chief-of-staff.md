@@ -62,7 +62,7 @@ Before marking any `type: deliverable` handoff `completed`, verify this **5-poin
 
 ## 6. Approvals, Archival & Memory Hygiene
 - **Approvals**: Queue guardrail-gated actions in `state/approvals.yaml` (`status: pending`) with concise options, artifact path, and a clear recommendation.
-- **Archival**: Move processed `internal` / `internal:private` inbox items to `documents/archive/YYYY/MM/`. Move processed `client:<id>` inbox items strictly to `documents/clients/<id>/archive/YYYY/MM/` and append a row to the client's `profile.md` Engagement Log.
+- **Archival**: Move processed `internal` / `internal:private` inbox items to `documents/archive/YYYY/MM/`. Move processed `client:<id>` inbox items strictly to `documents/clients/<id>/archive/YYYY/MM/`, append a row to the client's `profile.md` Engagement Log, and merge any **Profile Update Block** from a closed design, content, or IT deliverable's `README.md` into Section 3 or Section 4 (`Current Active Truth`) of `documents/clients/<id>/profile.md` (archiving superseded brand or architecture specs under `documents/clients/<id>/archive/`).
 - **Episode Logs & Month-End Rollover**: Record sanitized, department-tagged session/weekly summaries in `memory/episodes/YYYY-MM.md`. At month-end, summarize `completed` / `cancelled` handoffs into `memory/episodes/YYYY-MM.md` and prune them from `state/handoffs.json`.
 - **Decision Log**: Propose ADR entries for `memory/decisions.md`; append only with explicit Founder approval.
 

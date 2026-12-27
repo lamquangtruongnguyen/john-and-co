@@ -19,11 +19,11 @@ tasks:
     scope: internal
     language: en
     owner: chief-of-staff
-    status: todo
+    status: in_progress
     blockers: []
     created_at: "2026-12-27"
     updated_at: "2026-12-27"
-    notes: "Co-design one department at a time, starting with Wave 1 (brand-design and it)."
+    notes: "Wave 1 lean foundations complete (brand-design + it: agents/, rules/, TEMPLATE-profile.md Sections 3-4); next: run Wave 1 pilots to distill real skills and/or co-design Wave 2 (copywriting, affiliate-video, finance)."
 
 # Example (client-scoped entries must stay sanitized with opaque client IDs):
 # - id: TASK-010
